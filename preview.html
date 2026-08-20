@@ -1,0 +1,36 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Paste to PDF</title>
+<style>
+  body {
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 24px;
+    font: 15px/1.5 system-ui, sans-serif;
+    color: #111;
+  }
+  .noprint { margin-bottom: 20px; }
+  .noprint button {
+    font: inherit;
+    padding: 6px 14px;
+    margin-right: 8px;
+    cursor: pointer;
+  }
+  #out img { max-width: 100%; height: auto; }
+  #out pre { white-space: pre-wrap; word-break: break-word; font: 13px/1.5 ui-monospace, monospace; }
+  #out table { border-collapse: collapse; }
+
+  @media print {
+    body { margin: 0; max-width: none; padding: 0; }
+    .noprint { display: none; }
+  }
+  @page { margin: 15mm; }
+</style>
+
+<div class="noprint">
+  <button id="paste">Paste</button>
+  <button id="print">Print</button>
+</div>
+<div id="out">Reading clipboard&hellip;</div>
+
+<script src="preview.js"></script>
